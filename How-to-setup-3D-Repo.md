@@ -1,6 +1,6 @@
-First of all you need to get a copy of our GUI (releases can be found here) Note that if you are on windows 7, you may have to  install OpenSSL and/or Visual studio redistribution package to get it to work. Currently we only have releases for windows so if you are on a different platform you will have to compile the gui from scratch. The README in the repository + the travis file may give you some pointers on how to do that. 
+First of all you need to get a copy of our GUI (releases can be found [here](https://github.com/3drepo/3drepogui/releases)) Note that if you are on windows 7, you may have to  install [OpenSSL](https://slproweb.com/products/Win32OpenSSL.html) and/or [VS redistribution package](https://www.microsoft.com/en-gb/download/details.aspx?id=40784) to get it to work. Currently we only have releases for windows so if you are on a different platform you will have to compile the gui from scratch. The README in the repository + the travis file may give you some pointers on how to do that. 
 
-* Once you have that, you will need a database. Get yourself a copy of mongoDB and set it up as instructed.
+* Once you have that, you will need a database. Get yourself a copy of [MongoDB](https://docs.mongodb.org/manual/installation/#tutorials) and set it up as instructed.
 * Once you have a mongoDB instance running, you can connect to it (typically it will be on localhost:27017).
 * You can then import your model onto the GUI and save it into the database (drag and drop onto the gui, wait for it to load and visualise, click commit and fill in the blanks)
 * Create a user account for yourself under Repository -> Access Manager.
